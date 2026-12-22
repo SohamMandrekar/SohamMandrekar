@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Soham Mandrekar !
+# Hi, I'm Soham Mandrekar
 🎓 Computer Engineering student at GHRCEM, Pune.<br>💻 Full-Stack (MERN) & XR Developer.<br>🥽 AR/VR Club Lead <br>🧠 Passionate about crafting clean architecture and solving complex DSA problems.
 
 
